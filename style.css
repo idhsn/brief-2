@@ -1,6 +1,8 @@
-html {
+html,body {
     font-family: 'Cinzel', sans-serif;
-    background-color: rgba(251, 248, 241, 1);
+    background-color: transparent;
+    margin: 0;
+    padding: 0;
 }
 
 h3 {
@@ -10,6 +12,7 @@ h3 {
 .wrapper {
     display: grid;
     place-items: center;
+    margin-top: 5rem;
 }
 
 .circle {
@@ -94,13 +97,17 @@ h3 {
     font-size: 15px;
 }
 
+.book-card a{
+    text-decoration: none;
+    color: black;
+}
+
 .allbooks-button a{
     text-decoration: none;
     color: black;
     border: 2px solid black;
     border-radius: 10px;
     padding: 10px;
-    padding-right: 3rem;
     display: block;
     text-align: center;
     width: fit-content;
@@ -145,6 +152,7 @@ h3 {
 footer {
     background-color: rgba(247, 236, 222, 1);
     height: 180px;
+    width: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -193,15 +201,24 @@ footer p {
     padding: 6px;
 }
 
-.header-2 {
-    display: grid;
-    grid-template-columns: repeat(auto-fit , minmax(200px, 1fr));
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: rgba(247, 236, 222, 1);
+    padding-bottom: 1%;
+}
+
+header h1 {
+    margin-bottom: 0px;
 }
 
 .nav-icon {
-    justify-self: start;
-    height: 2rem;
-    width: 2rem;
+    font-size: 2rem;
     cursor: pointer;
 }
 
@@ -335,5 +352,250 @@ footer p {
 
 #You-might-like .container-1 {
     margin-bottom: 3rem;
+}
+
+.request-container {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.req-card {
+    display: flex;
+    background-color: #fff5e9;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 960px;
+    width: 100%;
+}
+
+.req-card img {
+    width: 300px;
+    height: 100%;
+    object-fit: cover;
+}
+
+.req-text {
+    padding: 30px;
+    flex: 1;
+}
+
+.req-text h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.req-text label {
+    margin-top: 15px;
+    color: #d38a1c;
+}
+
+.req-text input,
+.req-text textarea {
+    width: 100%;
+    padding: 10px 15px;
+    border: 2px solid #e3d2b9;
+    border-radius: 12px;
+    margin-top: 5px;
+    font-size: 16px;
+    background-color: #fffaf3;
+}
+
+.req-text textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.req-button {
+    margin-top: 20px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px;
+    background-color: #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.req-button:hover {
+    background-color: #323131;
+    color: white;
+}
+
+.twoin1-container {
+    flex: 1;
+    display: flex;
+    place-content: center;
+    padding: 2rem;
+}
+
+.The-BOX {
+    background-color: #f8efe5;
+    padding: 2rem;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.The-BOX h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.The-BOX label {
+    display: block;
+    margin: 0.5rem 0 0.3rem;
+}
+
+input[type="username"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 0.7rem;
+    margin-bottom: 1rem;
+    border: none;
+    border-radius: 5px;
+    background: #fff;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.checkbox a {
+    color: #c2a170;
+    text-decoration: none;
+}
+
+.checkbox .forgot {
+    margin-left: auto;
+    font-size: 0.9rem;
+}
+
+.twoin1-btn {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #d2b08b;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.switch-to {
+    text-align: center;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+}
+
+.switch-to a {
+    color: #c2a170;
+    text-decoration: none;
+}
+
+.bodybody {
+    background: url('imgs/photo-1524995997946-a1c2e315a42f.avif') no-repeat center center/cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: "Cinzel", serif;
+}
+
+.about-countainer {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.about-text {
+    background-color: #f8efe5;
+    max-width: 700px;
+    padding: 40px 50px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    color: #3a3a3a;
+}
+
+.about-text h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #2b2b2b;
+}
+
+.about-text p {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #555;
+    text-align: left;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+.overlay {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: rgba(0,0,0,0.9);
+    overflow-x: hidden;
+    transition: 0.5s;
+}
+
+#menu-toggle:checked ~ .overlay {
+    width: 100%;
+}
+
+.overlay-content {
+    position: relative;
+    top: 25%;
+    width: 100%;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.overlay a {
+    padding: 8px;
+    text-decoration: none;
+    font-size: 36px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+}
+
+.overlay a:hover,
+.overlay a:focus {
+    color: #f1f1f1;
+}
+
+.closebtn {
+    position: absolute;
+    top: 20px;
+    right: 45px;
+    font-size: 60px;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* Open button */
+.openbtn {
+    font-size: 30px;
+    cursor: pointer;
+    color: #333;
+    display: inline-block;
+    margin: 20px;
 }
 

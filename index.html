@@ -1,103 +1,117 @@
-    <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link href="https://fonts.googleapis.com/css2?family=Cinzel&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="style.css">
-        <title>Mimir</title>
-    </head>
-    <body>
-        <header>
-            <h1>Mimir</h1>
-            <nav></nav>
-        </header>
-        <div class="wrapper">
-            <div class="circle"></div>
-            <div class="quote">
-                <h2">A Reader Lives a Thousand Lives Before he Dies.</h2>
-            </div>
-        </div>
-        <div class="search-bar">
-            <img src="icons/search-normal.svg" alt="search image">
-            <input type="text" id="search" placeholder="Search by book or author">
-        </div>
-        <section id="Recently-Added">
-            <h3>Recently Added</h3>
-            <div class="container-1">
-                <div class="book-card">
-                    <img src="imgs/Rectangle 7.svg" alt="The Wicked Image">
-                    <h3>The Wicked</h3>
-                    <p>Gillen Mckelvie</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/Rectangle 8.svg" alt="Harry Potter Image">
-                    <h3>Harry Potter</h3>
-                    <p>J.K. Rowling</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/Rectangle 9.svg" alt="Work : A life well wasted">
-                    <h3>Work : A life well wasted</h3>
-                    <p>Robet Ashley</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/Rectangle 10.svg" alt="Howl’s Moving Castle Image">
-                    <h3>Howl’s Moving Castle</h3>
-                    <p>Hayao Miyazaki</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/Rectangle 12.svg" alt="The Jungle Image">
-                    <h3>The Jungle Book</h3>
-                    <p>Gillen Mckelvie</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/Rectangle 13.svg" alt="Frozen Image">
-                    <h3>Frozen</h3>
-                    <p>Jennifer Lee</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/Rectangle 14.svg" alt="Die Hard Image">
-                    <h3>Die Hard</h3>
-                    <p>Roderick Thorp</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/Rectangle 15.svg" alt="The Evil Dead Image">
-                    <h3>The Evil Dead</h3>
-                    <p>Sam Raimi</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/Rectangle 16.svg" alt="The Last of Us Image">
-                    <h3>The Last of Us</h3>
-                    <p>Neil Druckmann</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/Rectangle 11.svg" alt="The Last of Us Image">
-                    <h3>Well wasted</h3>
-                    <p>Hayao Miyazaki</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Mimir</title>
+</head>
+<body>
+    <header>
+        <h1>Mimir</h1>
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="openbtn">&#9776;</label>
+            <div class="overlay">
+                <label for="menu-toggle" class="closebtn">&times;</label>
+                <div class="overlay-content">
+                    <a href="index.html">Home</a>
+                    <a href="allbooks.html">All Books</a>
+                    <a href="req.html">Request A Book</a>
+                    <a href="about.html">About Us</a>
+                    <a href="login.html">Log In</a>
+                    <a href="signup.html">Sign Up</a>
                 </div>
             </div>
-        </section>
-        <div class="allbooks-button">
-            <a href="allbooks.html">
-                All Books
+    </header>
+    <div class="wrapper">
+        <div class="circle"></div>
+        <div class="quote">
+            <h2">A Reader Lives a Thousand Lives Before he Dies.</h2>
+        </div>
+    </div>
+    <div class="search-bar">
+        <img src="icons/search-normal.svg" alt="search image">
+        <input type="text" id="search" placeholder="Search by book or author">
+    </div>
+    <section id="Recently-Added">
+        <h3>Recently Added</h3>
+        <div class="container-1">
+            <div class="book-card">
+            <a href="single-page.html">
+                <img src="imgs/Rectangle 7.svg" alt="The Wicked Image">
+                <h3>The Wicked</h3>
+                <p>Gillen Mckelvie</p>
             </a>
-        </div>
-        <h3>Book Of The Week</h3>
-        <div class="container-2">
-            <img src="imgs/Rectangle 7.svg" alt="The Wicked Image">
-            <div>
-                <h2>The Wicked</h2>
-                <p class="author-and-stuff">Gillen Mckelvie  •  2012  •  Horror/Thriller</p>
-                <p class="description-bow">A teen looks to impress some girls by sneaking into the woods to find a house where a witch is said to live. He and his companions find out the hard way that the legend of the child-eating witch is true and she is back and on the hunt. a teen looks to impress some girls by sneaking into the woods to find a house where a witch is said to live. He and his companions find out the hard way that the legend of the child-eating witch is true and she is back and on the hunt.</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/Rectangle 8.svg" alt="Harry Potter Image">
+                <h3>Harry Potter</h3>
+                <p>J.K. Rowling</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/Rectangle 9.svg" alt="Work : A life well wasted">
+                <h3>Work : A life well wasted</h3>
+                <p>Robet Ashley</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/Rectangle 10.svg" alt="Howl’s Moving Castle Image">
+                <h3>Howl’s Moving Castle</h3>
+                <p>Hayao Miyazaki</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/Rectangle 12.svg" alt="The Jungle Image">
+                <h3>The Jungle Book</h3>
+                <p>Gillen Mckelvie</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/Rectangle 13.svg" alt="Frozen Image">
+                <h3>Frozen</h3>
+                <p>Jennifer Lee</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/Rectangle 14.svg" alt="Die Hard Image">
+                <h3>Die Hard</h3>
+                <p>Roderick Thorp</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/Rectangle 15.svg" alt="The Evil Dead Image">
+                <h3>The Evil Dead</h3>
+                <p>Sam Raimi</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/Rectangle 16.svg" alt="The Last of Us Image">
+                <h3>The Last of Us</h3>
+                <p>Neil Druckmann</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/Rectangle 11.svg" alt="The Last of Us Image">
+                <h3>Well wasted</h3>
+                <p>Hayao Miyazaki</p>
             </div>
         </div>
-        <footer>
-            <h2>
-                Mimir
-            </h2>
-            <p>
-                Youcode Library Books List
-            </p>
-        </footer>
-    </body>
-    </html>
+    </section>
+    <div class="allbooks-button">
+        <a href="allbooks.html">
+            All Books →
+        </a>
+    </div>
+    <h3>Book Of The Week</h3>
+    <div class="container-2">
+        <img src="imgs/Rectangle 7.svg" alt="The Wicked Image">
+        <div>
+            <h2>The Wicked</h2>
+            <p class="author-and-stuff">Gillen Mckelvie  •  2012  •  Horror/Thriller</p>
+            <p class="description-bow">A teen looks to impress some girls by sneaking into the woods to find a house where a witch is said to live. He and his companions find out the hard way that the legend of the child-eating witch is true and she is back and on the hunt. a teen looks to impress some girls by sneaking into the woods to find a house where a witch is said to live. He and his companions find out the hard way that the legend of the child-eating witch is true and she is back and on the hunt.</p>
+        </div>
+    </div>
+    <footer>
+        <h2>
+            Mimir
+        </h2>
+        <p>
+            Youcode Library Books List
+        </p>
+    </footer>
+</body>
+</html>

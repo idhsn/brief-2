@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Mimir</title>
+</head>
+<body>
+    <header>
+        <h1>Mimir</h1>
+            <div class="search-bar-2">
+                <img src="icons/search-normal.svg" alt="search image">
+                <input type="text" id="search" placeholder="Search by book or author">
+            </div>
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="openbtn">&#9776;</label>
+            <div class="overlay">
+                <label for="menu-toggle" class="closebtn">&times;</label>
+                <div class="overlay-content">
+                    <a href="index.html">Home</a>
+                    <a href="allbooks.html">All Books</a>
+                    <a href="req.html">Request A Book</a>
+                    <a href="about.html">About Us</a>
+                    <a href="login.html">Log In</a>
+                    <a href="signup.html">Sign Up</a>
+                </div>
+            </div>
+    </header>
+    <section class="twoin1-container">
+        <form class="The-BOX">
+            <h2>Create Account</h2>
+            <label>Full Name</label>
+            <input type="username" placeholder="Enter your full name" required />
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email" required />
+            <label>Password</label>
+            <input type="password" placeholder="Enter password" required />
+            <label>Confirm Password</label>
+            <input type="password" placeholder="Confirm password" required />
+            <div class="checkbox">
+                <input type="checkbox" required />
+                <span>I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></span>
+            </div>
+            <button type="submit" class="twoin1-btn">Create Account</button>
+            <p class="switch-to">Already have an account? <a href="login.html">Login</a></p>
+        </form>
+    </section>
+    <footer>
+        <h2>
+            Mimir
+        </h2>
+        <p>
+            Youcode Library Books List
+        </p>
+    </footer>
+</body>
+</html>

@@ -1,235 +1,247 @@
-    <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link href="https://fonts.googleapis.com/css2?family=Cinzel&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="style.css">
-        <title>Mimir</title>
-    </head>
-    <body>
-        <div class="header-2">
-            <h1>Mimir</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Mimir</title>
+</head>
+<body>
+    <header>
+        <h1>Mimir</h1>
             <div class="search-bar-2">
                 <img src="icons/search-normal.svg" alt="search image">
                 <input type="text" id="search" placeholder="Search by book or author">
             </div>
-            <div class="nav-icon">
-                <img src="icons/icons8-menu-50.svg" alt="menu image">
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="openbtn">&#9776;</label>
+            <div class="overlay">
+                <label for="menu-toggle" class="closebtn">&times;</label>
+                <div class="overlay-content">
+                    <a href="index.html">Home</a>
+                    <a href="allbooks.html">All Books</a>
+                    <a href="req.html">Request A Book</a>
+                    <a href="about.html">About Us</a>
+                    <a href="login.html">Log In</a>
+                    <a href="signup.html">Sign Up</a>
+                </div>
+            </div>
+    </header>
+    <section id="Recently-Added">
+        <h3>All Books</h3>
+        <div class="container-1">
+            <div class="book-card">
+                <a href="single-page.html">
+                <img src="imgs/Rectangle 7.svg" alt="The Wicked Image">
+                <h3>The Wicked</h3>
+                <p>Gillen Mckelvie</p>
+                </a>
+            </div>
+            <div class="book-card">
+                <img src="imgs/Rectangle 8.svg" alt="Harry Potter Image">
+                <h3>Harry Potter</h3>
+                <p>J.K. Rowling</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/Rectangle 9.svg" alt="Work : A life well wasted">
+                <h3>Work : A life well wasted</h3>
+                <p>Robet Ashley</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/Rectangle 10.svg" alt="Howl’s Moving Castle Image">
+                <h3>Howl’s Moving Castle</h3>
+                <p>Hayao Miyazaki</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/Rectangle 12.svg" alt="The Jungle Image">
+                <h3>The Jungle Book</h3>
+                <p>Gillen Mckelvie</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/Rectangle 13.svg" alt="Frozen Image">
+                <h3>Frozen</h3>
+                <p>Jennifer Lee</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/Rectangle 14.svg" alt="Die Hard Image">
+                <h3>Die Hard</h3>
+                <p>Roderick Thorp</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/Rectangle 15.svg" alt="The Evil Dead Image">
+                <h3>The Evil Dead</h3>
+                <p>Sam Raimi</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/Rectangle 16.svg" alt="The Last of Us Image">
+                <h3>The Last of Us</h3>
+                <p>Neil Druckmann</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/Rectangle 11.svg" alt="The Last of Us Image">
+                <h3>Well wasted</h3>
+                <p>Hayao Miyazaki</p>
+            </div>
+            <div class="book-card">
+                <img src="/imgs/9780141199078-jacket-large.webp" alt="Pride and Prejudice Image">
+                <h3>Pride and Prejudice</h3>
+                <p>Jane Austen</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9781784752637-jacket-large.webp" alt="To Kill a Mockingbird Image">
+                <h3>To Kill a Mockingbird</h3>
+                <p>Harper Lee</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780241341469-jacket-large.webp" alt="The Great Gatsby Image">
+                <h3>The Great Gatsby</h3>
+                <p>F. Scott Fitzgerald</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780241968581-jacket-large.webp" alt="One Hundred Years of Solitude Image">
+                <h3>One Hundred Years of Solitude</h3>
+                <p>Gabriel García Márquez</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780141182575-jacket-large.webp" alt="In Cold Blood Image">
+                <h3>In Cold Blood</h3>
+                <p>Truman Capote</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780241281901-jacket-large.webp" alt="Wide Sargasso Sea Image">
+                <h3>Wide Sargasso Sea</h3>
+                <p>Jean Rhys</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9781784870140-jacket-large.webp" alt="Brave New World Image">
+                <h3>Brave New World</h3>
+                <p>Aldous Huxley</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780141371504-jacket-large.webp" alt="I Capture The Castle Image">
+                <h3>I Capture The Castle</h3>
+                <p>Dodie Smith</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780141040387-jacket-large.webp" alt="Jane Eyre Image">
+                <h3>Jane Eyre</h3>
+                <p>Charlotte Bronte</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780140449136-jacket-large.webp" alt="Crime and Punishment Image">
+                <h3>Crime and Punishment</h3>
+                <p>Fyodor Dostoevsky</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780241621905-jacket-large.webp" alt="The Secret History Image">
+                <h3>The Secret History</h3>
+                <p>Donna Tartt</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780241341490-jacket-large.webp" alt="The Call of the Wild Image">
+                <h3>The Call of the Wild</h3>
+                <p>Jack London</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780141197692-jacket-large.webp" alt="Persuasion Image">
+                <h3>Persuasion</h3>
+                <p>Jane Austen</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780241248744-jacket-large.webp" alt="Les Miserables Image">
+                <h3>Les Miserables</h3>
+                <p>Victor Hugo</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780142437247-jacket-large.webp" alt="Moby-Dick Image">
+                <h3>Moby-Dick</h3>
+                <p>Herman Melville</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780241341681-jacket-large.webp" alt="To the Lighthouse Image">
+                <h3>To the Lighthouse</h3>
+                <p>Virginia Woolf</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780099276456-jacket-large.webp" alt="The Death of the Heart Image">
+                <h3>The Death of the Heart</h3>
+                <p>Elizabeth Bowen</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780141973883-jacket-large.webp" alt="Frankenstein Image">
+                <h3>Frankenstein</h3>
+                <p>Mary Shelley</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780099540946-jacket-large.webp" alt="The Master and Margarita Image">
+                <h3>The Master and Margarita</h3>
+                <p>Mikhail Bulgakov</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780141187785-jacket-large.webp" alt="The Go-Between Image">
+                <h3>The Go-Between</h3>
+                <p>L. P. Hartley</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780140444445-jacket-large.webp" alt="The Iliad Image">
+                <h3>The Iliad</h3>
+                <p>Homer</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780141187884-jacket-large.webp" alt="One Flew Over the Cuckoo's Nest Image">
+                <h3>One Flew Over the Cuckoo's Nest</h3>
+                <p>Ken Kesey</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9781787302549-jacket-large.webp" alt="Nineteen Eighty-Four Image">
+                <h3>Nineteen Eighty-Four</h3>
+                <p>George Orwell</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9781784878672-jacket-large.webp" alt="Beloved Image">
+                <h3>Beloved</h3>
+                <p>Toni Morrison</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780241950432-jacket-large.webp" alt="The Catcher in the Rye Image">
+                <h3>The Catcher in the Rye</h3>
+                <p>J.D. Salinger</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9781841591001-jacket-large.webp" alt="The Code of the Woosters Image">
+                <h3>The Code of the Woosters</h3>
+                <p>P.G. Wodehouse</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780141439846-jacket-large.webp" alt="Dracula Image">
+                <h3>Dracula</h3>
+                <p>Bram Stoker</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780141189116-jacket-large.webp" alt="The Outsiders Image">
+                <h3>The Outsiders</h3>
+                <p>S. E. Hinton</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780141181479-jacket-large.webp" alt="The Chrysalids Image">
+                <h3>The Chrysalids</h3>
+                <p>John Wyndham</p>
+            </div>
+            <div class="book-card">
+                <img src="imgs/9780141959801-jacket-large.webp" alt="War and Peace Image">
+                <h3>War and Peace</h3>
+                <p>Leo Tolstoy</p>
             </div>
         </div>
-        <section id="Recently-Added">
-            <h3>All Books</h3>
-            <div class="container-1">
-                <div class="book-card">
-                    <img src="imgs/Rectangle 7.svg" alt="The Wicked Image">
-                    <h3>The Wicked</h3>
-                    <p>Gillen Mckelvie</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/Rectangle 8.svg" alt="Harry Potter Image">
-                    <h3>Harry Potter</h3>
-                    <p>J.K. Rowling</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/Rectangle 9.svg" alt="Work : A life well wasted">
-                    <h3>Work : A life well wasted</h3>
-                    <p>Robet Ashley</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/Rectangle 10.svg" alt="Howl’s Moving Castle Image">
-                    <h3>Howl’s Moving Castle</h3>
-                    <p>Hayao Miyazaki</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/Rectangle 12.svg" alt="The Jungle Image">
-                    <h3>The Jungle Book</h3>
-                    <p>Gillen Mckelvie</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/Rectangle 13.svg" alt="Frozen Image">
-                    <h3>Frozen</h3>
-                    <p>Jennifer Lee</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/Rectangle 14.svg" alt="Die Hard Image">
-                    <h3>Die Hard</h3>
-                    <p>Roderick Thorp</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/Rectangle 15.svg" alt="The Evil Dead Image">
-                    <h3>The Evil Dead</h3>
-                    <p>Sam Raimi</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/Rectangle 16.svg" alt="The Last of Us Image">
-                    <h3>The Last of Us</h3>
-                    <p>Neil Druckmann</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/Rectangle 11.svg" alt="The Last of Us Image">
-                    <h3>Well wasted</h3>
-                    <p>Hayao Miyazaki</p>
-                </div>
-                <div class="book-card">
-                    <img src="/imgs/9780141199078-jacket-large.webp" alt="Pride and Prejudice Image">
-                    <h3>Pride and Prejudice</h3>
-                    <p>Jane Austen</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9781784752637-jacket-large.webp" alt="To Kill a Mockingbird Image">
-                    <h3>To Kill a Mockingbird</h3>
-                    <p>Harper Lee</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780241341469-jacket-large.webp" alt="The Great Gatsby Image">
-                    <h3>The Great Gatsby</h3>
-                    <p>F. Scott Fitzgerald</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780241968581-jacket-large.webp" alt="One Hundred Years of Solitude Image">
-                    <h3>One Hundred Years of Solitude</h3>
-                    <p>Gabriel García Márquez</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780141182575-jacket-large.webp" alt="In Cold Blood Image">
-                    <h3>In Cold Blood</h3>
-                    <p>Truman Capote</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780241281901-jacket-large.webp" alt="Wide Sargasso Sea Image">
-                    <h3>Wide Sargasso Sea</h3>
-                    <p>Jean Rhys</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9781784870140-jacket-large.webp" alt="Brave New World Image">
-                    <h3>Brave New World</h3>
-                    <p>Aldous Huxley</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780141371504-jacket-large.webp" alt="I Capture The Castle Image">
-                    <h3>I Capture The Castle</h3>
-                    <p>Dodie Smith</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780141040387-jacket-large.webp" alt="Jane Eyre Image">
-                    <h3>Jane Eyre</h3>
-                    <p>Charlotte Bronte</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780140449136-jacket-large.webp" alt="Crime and Punishment Image">
-                    <h3>Crime and Punishment</h3>
-                    <p>Fyodor Dostoevsky</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780241621905-jacket-large.webp" alt="The Secret History Image">
-                    <h3>The Secret History</h3>
-                    <p>Donna Tartt</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780241341490-jacket-large.webp" alt="The Call of the Wild Image">
-                    <h3>The Call of the Wild</h3>
-                    <p>Jack London</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780141197692-jacket-large.webp" alt="Persuasion Image">
-                    <h3>Persuasion</h3>
-                    <p>Jane Austen</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780241248744-jacket-large.webp" alt="Les Miserables Image">
-                    <h3>Les Miserables</h3>
-                    <p>Victor Hugo</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780142437247-jacket-large.webp" alt="Moby-Dick Image">
-                    <h3>Moby-Dick</h3>
-                    <p>Herman Melville</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780241341681-jacket-large.webp" alt="To the Lighthouse Image">
-                    <h3>To the Lighthouse</h3>
-                    <p>Virginia Woolf</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780099276456-jacket-large.webp" alt="The Death of the Heart Image">
-                    <h3>The Death of the Heart</h3>
-                    <p>Elizabeth Bowen</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780141973883-jacket-large.webp" alt="Frankenstein Image">
-                    <h3>Frankenstein</h3>
-                    <p>Mary Shelley</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780099540946-jacket-large.webp" alt="The Master and Margarita Image">
-                    <h3>The Master and Margarita</h3>
-                    <p>Mikhail Bulgakov</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780141187785-jacket-large.webp" alt="The Go-Between Image">
-                    <h3>The Go-Between</h3>
-                    <p>L. P. Hartley</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780140444445-jacket-large.webp" alt="The Iliad Image">
-                    <h3>The Iliad</h3>
-                    <p>Homer</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780141187884-jacket-large.webp" alt="One Flew Over the Cuckoo's Nest Image">
-                    <h3>One Flew Over the Cuckoo's Nest</h3>
-                    <p>Ken Kesey</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9781787302549-jacket-large.webp" alt="Nineteen Eighty-Four Image">
-                    <h3>Nineteen Eighty-Four</h3>
-                    <p>George Orwell</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9781784878672-jacket-large.webp" alt="Beloved Image">
-                    <h3>Beloved</h3>
-                    <p>Toni Morrison</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780241950432-jacket-large.webp" alt="The Catcher in the Rye Image">
-                    <h3>The Catcher in the Rye</h3>
-                    <p>J.D. Salinger</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9781841591001-jacket-large.webp" alt="The Code of the Woosters Image">
-                    <h3>The Code of the Woosters</h3>
-                    <p>P.G. Wodehouse</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780141439846-jacket-large.webp" alt="Dracula Image">
-                    <h3>Dracula</h3>
-                    <p>Bram Stoker</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780141189116-jacket-large.webp" alt="The Outsiders Image">
-                    <h3>The Outsiders</h3>
-                    <p>S. E. Hinton</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780141181479-jacket-large.webp" alt="The Chrysalids Image">
-                    <h3>The Chrysalids</h3>
-                    <p>John Wyndham</p>
-                </div>
-                <div class="book-card">
-                    <img src="imgs/9780141959801-jacket-large.webp" alt="War and Peace Image">
-                    <h3>War and Peace</h3>
-                    <p>Leo Tolstoy</p>
-                </div>
-            </div>
-        </section>
-        <footer>
-            <h2>
-                Mimir
-            </h2>
-            <p>
-                Youcode Library Books List
-            </p>
-        </footer>
-    </body>
-    </html>
+    </section>
+    <footer>
+        <h2>
+            Mimir
+        </h2>
+        <p>
+            Youcode Library Books List
+        </p>
+    </footer>
+</body>
+</html>

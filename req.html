@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Mimir</title>
+</head>
+<body>
+    <header>
+        <h1>Mimir</h1>
+            <div class="search-bar-2">
+                <img src="icons/search-normal.svg" alt="search image">
+                <input type="text" id="search" placeholder="Search by book or author">
+            </div>
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="openbtn">&#9776;</label>
+            <div class="overlay">
+                <label for="menu-toggle" class="closebtn">&times;</label>
+                <div class="overlay-content">
+                    <a href="index.html">Home</a>
+                    <a href="allbooks.html">All Books</a>
+                    <a href="req.html">Request A Book</a>
+                    <a href="about.html">About Us</a>
+                    <a href="login.html">Log In</a>
+                    <a href="signup.html">Sign Up</a>
+                </div>
+            </div>
+    </header>
+<section class="request-container">
+    <div class="req-card">
+            <img src="imgs/Blue White Brown Minimalist Simple Clean Life Story Book Mockup Instagram Post.webp" alt="Request a Book">
+        <div class="req-text">
+            <h2>Request A Book For Us</h2>
+            <form>
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Your full name">
+                <label for="email">E-Mail</label>
+                <input type="email" id="email" placeholder="Your email">
+                <label for="recommendation">Book Recommendations</label>
+                <textarea id="recommendation" placeholder="Show us your taste!"></textarea>
+                <button class="req-button" type="submit">Send →</button>
+            </form>
+        </div>
+    </div>
+</section>
+<footer>
+    <h2>Mimir</h2>
+    <p>Youcode Library Books List</p>
+</footer>
+</body>
+</html>
