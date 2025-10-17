@@ -394,7 +394,7 @@ header h1 {
 .req-text input,
 .req-text textarea {
     width: 100%;
-    padding: 10px 15px;
+    padding: 10px 7px;
     border: 2px solid #e3d2b9;
     border-radius: 12px;
     margin-top: 5px;
@@ -590,7 +590,6 @@ input[type="password"] {
     cursor: pointer;
 }
 
-/* Open button */
 .openbtn {
     font-size: 30px;
     cursor: pointer;
@@ -599,3 +598,168 @@ input[type="password"] {
     margin: 20px;
 }
 
+
+/* phone shit */
+@media (max-width: 768px) {
+    h3 {
+        margin-left: 1rem;
+    }
+
+    .wrapper {
+        margin-top: 3rem;
+    }
+
+    .circle {
+        transform: translate(-5rem, -1rem);
+        width: 80px;
+        height: 80px;
+    }
+
+    .quote {
+        width: 90%;
+        font-size: 28px;
+        line-height: 120%;
+    }
+
+    .search-bar input,
+    .search-bar-2 input {
+        width: 90%;
+        height: 40px;
+        font-size: 14px;
+    }
+
+    .search-bar img,
+    .search-bar-2 img {
+        transform: translate(5rem);
+        padding: 4px;
+        width: 1.2rem;
+        height: 1.2rem;
+    }
+
+    .container-1 {
+        padding: 0 10px;
+        gap: 0.8rem;
+    }
+
+    .book-card img {
+        width: 150px;
+        height: 220px;
+    }
+
+    .book-card h3,
+    .book-card p {
+        width: 150px;
+        font-size: 14px;
+    }
+
+    .allbooks-button a {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .container-2 {
+        grid-template-columns: 1fr;
+        margin: 1rem;
+        gap: 1.5rem;
+    }
+
+    .container-2 img {
+        width: 100%;
+        height: auto;
+    }
+
+    .container-2 h2 {
+        font-size: 2rem;
+        padding-left: 0;
+        text-align: center;
+    }
+
+    .author-and-stuff,
+    .description-bow {
+        padding-left: 0;
+        text-align: center;
+    }
+
+    .container-3 {
+        flex-direction: column;
+        padding: 20px 10px;
+        gap: 20px;
+    }
+
+    .container-3 img,
+    .author-card {
+        width: 90%;
+    }
+
+    .container-4 {
+        margin: 1rem;
+        padding: 2rem 1rem;
+    }
+
+    .Reviews {
+        margin: 1rem;
+        padding: 1rem;
+    }
+
+    .req-card {
+        flex-direction: column;
+    }
+
+    .req-card img {
+        width: 100%;
+        height: auto;
+    }
+
+    .req-text {
+        padding: 20px;
+    }
+
+    .twoin1-container {
+        padding: 1rem;
+    }
+
+    .The-BOX {
+        width: 100%;
+        padding: 1rem;
+    }
+}
+
+/* Tablets type shit */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .container-2 {
+        grid-template-columns: 1fr 1fr;
+        margin: 2rem;
+    }
+
+    .container-2 img {
+        width: 100%;
+        height: auto;
+    }
+
+    .container-2 h2 {
+        font-size: 2.5rem;
+        padding-left: 1rem;
+    }
+
+    .author-and-stuff,
+    .description-bow {
+        padding-left: 1rem;
+    }
+
+    .container-4,
+    .Reviews {
+        margin: 2rem;
+        padding: 2rem;
+    }
+
+    .container-3 {
+        flex-direction: column;
+        padding: 2rem;
+        gap: 30px;
+    }
+
+    .container-3 img,
+    .author-card {
+        width: 100%;
+    }
+}
